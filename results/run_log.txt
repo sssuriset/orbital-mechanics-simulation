@@ -1,0 +1,25 @@
+a = 6916.337 km, e = 0.01209641, analytical period = 5724.546715 s
+Explicit Euler: measured convergence order = 0.9552
+Semi-implicit Euler: measured convergence order = 0.9928
+Velocity Verlet: measured convergence order = 2.0000
+Explicit Euler, h=1s: maximum energy error 42.91706%, RMS position error 12144.411 km
+Explicit Euler, h=5s: maximum energy error 64.79597%, RMS position error 16948.616 km
+Explicit Euler, h=10s: maximum energy error 71.8896%, RMS position error 20428.087 km
+Explicit Euler, h=30s: maximum energy error 80.76535%, RMS position error 28952.637 km
+Explicit Euler, h=60s: maximum energy error 85.99048%, RMS position error 39661.532 km
+Explicit Euler, h=120s: maximum energy error 92.65525%, RMS position error 73240.246 km
+Explicit Euler, h=300s: maximum energy error 107.5977%, RMS position error 533302.315 km
+Semi-implicit Euler, h=1s: maximum energy error 0.001387983%, RMS position error 8.202 km
+Semi-implicit Euler, h=5s: maximum energy error 0.008253667%, RMS position error 41.317 km
+Semi-implicit Euler, h=10s: maximum energy error 0.02031662%, RMS position error 168.231 km
+Semi-implicit Euler, h=30s: maximum energy error 0.1181196%, RMS position error 1768.665 km
+Semi-implicit Euler, h=60s: maximum energy error 0.4336173%, RMS position error 6814.026 km
+Semi-implicit Euler, h=120s: maximum energy error 1.695146%, RMS position error 9120.481 km
+Semi-implicit Euler, h=300s: maximum energy error 10.63553%, RMS position error 10012.427 km
+Velocity Verlet, h=1s: maximum energy error 1.45865e-06%, RMS position error 1.037 km
+Velocity Verlet, h=5s: maximum energy error 3.644324e-05%, RMS position error 25.922 km
+Velocity Verlet, h=10s: maximum energy error 0.0001454903%, RMS position error 103.681 km
+Velocity Verlet, h=30s: maximum energy error 0.001282321%, RMS position error 931.508 km
+Velocity Verlet, h=60s: maximum energy error 0.004765898%, RMS position error 3646.000 km
+Velocity Verlet, h=120s: maximum energy error 0.01338929%, RMS position error 10485.463 km
+Velocity Verlet, h=300s: maximum energy error 0.13113%, RMS position error 9955.440 km

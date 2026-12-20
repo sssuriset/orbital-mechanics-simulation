@@ -1,0 +1,4 @@
+method,fitted_order,theoretical_order,fit_steps_per_period
+Explicit Euler,0.9551590287149784,1,"480,960,1920,3840"
+Semi-implicit Euler,0.9927696010985608,1,"480,960,1920,3840"
+Velocity Verlet,1.999969316732818,2,"480,960,1920,3840"

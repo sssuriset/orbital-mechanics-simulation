@@ -1,0 +1,15 @@
+test_angular_momentum (test_orbit.TestOrbit.test_angular_momentum) ... ok
+test_circular_and_retrograde_reference (test_orbit.TestOrbit.test_circular_and_retrograde_reference) ... ok
+test_convergence_order (test_orbit.TestOrbit.test_convergence_order) ... ok
+test_exact_final_time (test_orbit.TestOrbit.test_exact_final_time) ... ok
+test_first_revolution (test_orbit.TestOrbit.test_first_revolution) ... ok
+test_initial_conditions_and_reference_period (test_orbit.TestOrbit.test_initial_conditions_and_reference_period) ... ok
+test_invalid_input (test_orbit.TestOrbit.test_invalid_input) ... ok
+test_kepler_equation (test_orbit.TestOrbit.test_kepler_equation) ... ok
+test_one_step_formulas (test_orbit.TestOrbit.test_one_step_formulas) ... ok
+test_rotated_eccentric_reference (test_orbit.TestOrbit.test_rotated_eccentric_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.198s
+
+OK
